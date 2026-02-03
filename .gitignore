@@ -1,0 +1,9 @@
+# Dependency directories
+node_modules/
+
+# Package lock files
+package-lock.json
+
+.DS_Store
+
+.env

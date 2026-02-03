@@ -1,0 +1,24 @@
+doctype html 
+html 
+  head 
+    title Add customer 
+    link(href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css", rel="stylesheet")
+  body 
+    div.container.mt-5
+      h1.mb-4 New customer 
+      form(action='/addcustomer', method='POST') 
+        div.mb-3
+          label.form-label(for="firstname") Firstname
+          input.form-control(type="text", name="firstname", id="firstname", placeholder="Enter firsname") 
+        div.mb-3
+          label.form-label(for="lastname") Latname
+          input.form-control(type="text", name="lastname", id="lastname", placeholder="Enter lastname") 
+        div.mb-3
+          label.form-label(for="email") Email
+          input.form-control(type="text", name="email", id="email", placeholder="Enter email")
+        div.mb-3
+          label.form-label(for="phone") Phone
+          input.form-control(type="text", name="phone", id="phone", placeholder="Enter phone") 
+        div 
+          input.btn.btn-primary(type="submit", value="Add")
+          a.btn.btn-secondary.ms-2(href="/") Cancel
